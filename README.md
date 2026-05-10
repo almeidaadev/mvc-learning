@@ -1,7 +1,7 @@
 # Learning use MVC structure 
 
 <h3 style="color:orange">what's MVC? </h3>
-#### It's an architectural pattern <br> Where the acronym MVC means Model, View, Controller
+<h3>It's an architectural pattern <br> Where the acronym MVC means Model, View, Controller</h3>
 
 ### where Model is responsible for work with the database
 ### database queries search for a spefic thing
